@@ -1,0 +1,28 @@
+camera:
+  model: D415
+  color_width: 640
+  color_height: 480
+  depth_width: 640
+  depth_height: 480
+  fps: 30
+  warmup_frames: 30
+
+measurement:
+  # Минимальная высота над плоскостью стола, мм (шум / пыль / ковёр)
+  min_object_height_mm: 8.0
+  # Максимальная высота объекта над столом, мм
+  max_object_height_mm: 400.0
+  # Максимальная дистанция от камеры до объекта, мм
+  max_object_distance_mm: 1500.0
+  # Допуск RANSAC-плоскости стола, мм (больше — устойчивее на ковре)
+  plane_distance_threshold_mm: 6.0
+  # Минимальное число точек объекта для измерения
+  min_object_points: 80
+  # Сглаживание: медиана по N кадрам (1 = без усреднения)
+  temporal_median_frames: 3
+
+# Ограничения из постановки задачи (мм)
+sorting_limits:
+  pak_max: [500, 500, 500]
+  sorter_min: [10, 10, 10]
+  sorter_max: [450, 320, 320]
