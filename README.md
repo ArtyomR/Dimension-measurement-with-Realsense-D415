@@ -222,3 +222,7 @@ Prototype/
 ```bash
 python scripts/diagnose_depth.py
 ```
+
+## Пример preview
+
+![Capture result](https://github.com/ArtyomR/Dimension-measurement-with-Realsense-D415/blob/main/capture_result_2.png)
